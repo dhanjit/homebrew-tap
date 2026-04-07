@@ -25,9 +25,10 @@ class Moitumi < Formula
 
   def install
     bin.install "bin/moitumi"
+    bin.install "bin/moitumi-attach-agent"
     (libexec/"moitumi").install Dir["libexec/moitumi/*"]
     (lib/"moitumi").install Dir["lib/moitumi/*"]
-    (share/"moitumi").install Dir["share/moitumi/*"]
+    (share/"moitumi").install Dir["share/moitumi/*"] if Dir.exist?("share/moitumi")
   end
 
   def caveats
