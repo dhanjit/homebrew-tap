@@ -2,7 +2,6 @@ class Moitumi < Formula
   desc "Personal cognitive assistant — graph-based knowledge system"
   homepage "https://github.com/dhanjit/moitumi"
   version "0.1.0"
-  license "MIT"
 
   on_macos do
     on_arm do
